@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>Dotrails.BuildingBlocks.Domain</RootNamespace>
+  </PropertyGroup>
+</Project>

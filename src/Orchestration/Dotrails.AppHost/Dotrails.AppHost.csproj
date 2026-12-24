@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <UserSecretsId>dotrails-apphost-dev</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Aspire.Hosting.AppHost" />
+    <PackageReference Include="Aspire.Hosting.Dotnet" />
+    <PackageReference Include="Aspire.Hosting.PostgreSQL" />
+    <PackageReference Include="Aspire.Hosting.RabbitMQ" />
+    <PackageReference Include="Aspire.Hosting.Redis" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Gateway\Dotrails.Gateway\Dotrails.Gateway.csproj" ReferenceOutputAssembly="false" />
+    <ProjectReference Include="..\..\Services\Identity\Dotrails.Identity.Api\Dotrails.Identity.Api.csproj" ReferenceOutputAssembly="false" />
+    <ProjectReference Include="..\..\Services\NetworkOps\Dotrails.NetworkOps.Api\Dotrails.NetworkOps.Api.csproj" ReferenceOutputAssembly="false" />
+    <ProjectReference Include="..\..\Services\Commercial\Dotrails.Commercial.Api\Dotrails.Commercial.Api.csproj" ReferenceOutputAssembly="false" />
+    <ProjectReference Include="..\..\Services\Comms\Dotrails.Comms.Api\Dotrails.Comms.Api.csproj" ReferenceOutputAssembly="false" />
+  </ItemGroup>
+</Project>

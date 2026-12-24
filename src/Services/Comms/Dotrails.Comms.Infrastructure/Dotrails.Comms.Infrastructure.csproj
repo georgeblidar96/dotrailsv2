@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\BuildingBlocks\Dotrails.BuildingBlocks.Infrastructure\Dotrails.BuildingBlocks.Infrastructure.csproj" />
+    <ProjectReference Include="..\Dotrails.Comms.Application\Dotrails.Comms.Application.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.SignalR.StackExchangeRedis" />
+  </ItemGroup>
+</Project>

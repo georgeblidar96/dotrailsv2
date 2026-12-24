@@ -1,0 +1,49 @@
+<Solution>
+  <Folder Name="/Orchestration/">
+    <Project Path="src/Orchestration/Dotrails.AppHost/Dotrails.AppHost.csproj" />
+    <Project Path="src/Orchestration/Dotrails.ServiceDefaults/Dotrails.ServiceDefaults.csproj" />
+  </Folder>
+
+  <Folder Name="/Gateway/">
+    <Project Path="src/Gateway/Dotrails.Gateway/Dotrails.Gateway.csproj" />
+  </Folder>
+
+  <Folder Name="/BuildingBlocks/">
+    <Project Path="src/BuildingBlocks/Dotrails.BuildingBlocks.Domain/Dotrails.BuildingBlocks.Domain.csproj" />
+    <Project Path="src/BuildingBlocks/Dotrails.BuildingBlocks.Application/Dotrails.BuildingBlocks.Application.csproj" />
+    <Project Path="src/BuildingBlocks/Dotrails.BuildingBlocks.Infrastructure/Dotrails.BuildingBlocks.Infrastructure.csproj" />
+    <Project Path="src/BuildingBlocks/Dotrails.Contracts/Dotrails.Contracts.csproj" />
+  </Folder>
+
+  <Folder Name="/Services/Identity/">
+    <Project Path="src/Services/Identity/Dotrails.Identity.Domain/Dotrails.Identity.Domain.csproj" />
+    <Project Path="src/Services/Identity/Dotrails.Identity.Application/Dotrails.Identity.Application.csproj" />
+    <Project Path="src/Services/Identity/Dotrails.Identity.Infrastructure/Dotrails.Identity.Infrastructure.csproj" />
+    <Project Path="src/Services/Identity/Dotrails.Identity.Api/Dotrails.Identity.Api.csproj" />
+  </Folder>
+
+  <Folder Name="/Services/NetworkOps/">
+    <Project Path="src/Services/NetworkOps/Dotrails.NetworkOps.Domain/Dotrails.NetworkOps.Domain.csproj" />
+    <Project Path="src/Services/NetworkOps/Dotrails.NetworkOps.Application/Dotrails.NetworkOps.Application.csproj" />
+    <Project Path="src/Services/NetworkOps/Dotrails.NetworkOps.Infrastructure/Dotrails.NetworkOps.Infrastructure.csproj" />
+    <Project Path="src/Services/NetworkOps/Dotrails.NetworkOps.Api/Dotrails.NetworkOps.Api.csproj" />
+  </Folder>
+
+  <Folder Name="/Services/Commercial/">
+    <Project Path="src/Services/Commercial/Dotrails.Commercial.Domain/Dotrails.Commercial.Domain.csproj" />
+    <Project Path="src/Services/Commercial/Dotrails.Commercial.Application/Dotrails.Commercial.Application.csproj" />
+    <Project Path="src/Services/Commercial/Dotrails.Commercial.Infrastructure/Dotrails.Commercial.Infrastructure.csproj" />
+    <Project Path="src/Services/Commercial/Dotrails.Commercial.Api/Dotrails.Commercial.Api.csproj" />
+  </Folder>
+
+  <Folder Name="/Services/Comms/">
+    <Project Path="src/Services/Comms/Dotrails.Comms.Domain/Dotrails.Comms.Domain.csproj" />
+    <Project Path="src/Services/Comms/Dotrails.Comms.Application/Dotrails.Comms.Application.csproj" />
+    <Project Path="src/Services/Comms/Dotrails.Comms.Infrastructure/Dotrails.Comms.Infrastructure.csproj" />
+    <Project Path="src/Services/Comms/Dotrails.Comms.Api/Dotrails.Comms.Api.csproj" />
+  </Folder>
+
+  <Folder Name="/Tests/">
+    <Project Path="tests/Dotrails.ArchitectureTests/Dotrails.ArchitectureTests.csproj" />
+  </Folder>
+</Solution>

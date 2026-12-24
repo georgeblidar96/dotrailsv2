@@ -1,0 +1,33 @@
+## .NET / C#
+bin/
+obj/
+out/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+.idea/
+*.DotSettings.user
+TestResults/
+coverage*/
+*.trx
+*.coverage
+*.coveragexml
+publish/
+appsettings.Development.local.json
+secrets.json
+
+## Frontend / Node / pnpm / Next.js
+node_modules/
+.pnpm-store/
+.turbo/
+.next/
+dist/
+build/
+.env.local
+.env.*.local
+
+## macOS / OS
+.DS_Store
+Thumbs.db

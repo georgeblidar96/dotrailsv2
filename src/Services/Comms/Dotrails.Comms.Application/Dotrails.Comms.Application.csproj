@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\BuildingBlocks\Dotrails.BuildingBlocks.Application\Dotrails.BuildingBlocks.Application.csproj" />
+    <ProjectReference Include="..\..\..\BuildingBlocks\Dotrails.Contracts\Dotrails.Contracts.csproj" />
+    <ProjectReference Include="..\Dotrails.Comms.Domain\Dotrails.Comms.Domain.csproj" />
+  </ItemGroup>
+</Project>

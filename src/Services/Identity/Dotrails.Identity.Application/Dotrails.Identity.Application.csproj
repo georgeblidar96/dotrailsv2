@@ -4,4 +4,7 @@
     <ProjectReference Include="..\..\..\BuildingBlocks\Dotrails.Contracts\Dotrails.Contracts.csproj" />
     <ProjectReference Include="..\Dotrails.Identity.Domain\Dotrails.Identity.Domain.csproj" />
   </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Dapper" />
+  </ItemGroup>
 </Project>
